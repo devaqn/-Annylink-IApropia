@@ -1,0 +1,12 @@
+{
+  "porta": 3777,
+  "backend": "ollama",
+  "ollama": {
+    "url": "http://localhost:11434",
+    "modelo": "qwen2.5:3b"
+  },
+  "groq": {
+    "apiKey": "COLE_SUA_CHAVE_AQUI",
+    "modelo": "llama-3.3-70b-versatile"
+  }
+}
